@@ -3,7 +3,7 @@
 
 package:
   name: r-tigerr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: edd09c4f21b2e044ea8f5a57d76a0f32ad5994c06a46a1ce7e4b03d714a8d612
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
